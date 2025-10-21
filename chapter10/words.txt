@@ -1,0 +1,992 @@
+abase(v.) : to lower, demean, degrade
+_
+abate(v.) : to lessen, to reduce in severity
+_
+abbreviate(v.) : to shorten, reduce
+_
+abduct(v.) : to kidnap
+_
+aberration(n.) : a deviation from the expected course
+_
+abhor(v.) : to hate, loathe
+_
+abide(v.) : to put up with, tolerate
+_
+abject(adj.) : of the most miserable or contemptible kind
+_
+abort(v.) : to give up unfinished
+_
+abridge(v.) : to shorten, cut down
+_
+abrogate(v.) : to abolish, often by authority
+_
+abscond(v.) : to sneak away and hide
+_
+abundant(adj.) : in great numbers
+_
+accede(v.) : to agree
+_
+accentuate(v.) : to emphasize, to highlight
+_
+accommodating(adj.) : obliging, helpful
+_
+accost(v.) : to approach or confront aggressively
+_
+acumen(n.) : keen insight
+_
+acute(adj.) : sharp, severe
+_
+affable(adj.) : friendly, amiable
+_
+affluent(adj.) : rich, wealthy
+_
+aggrandize(v.) : to increase or make greater
+_
+aggregate(v.) : to gather, amass
+_
+aghast(adj.) : struck by amazement or terror
+_
+agoraphobia(n.) : an abnormal fear of open or public places
+_
+akimbo(adj.) : with hands on hips and elbows extending outward
+_
+alacrity(n.) : speed, readiness
+_
+algid(adj.) : frigid, cold
+_
+allay(v.) : to sooth, assuage
+_
+alleviate(v.) : to relieve
+_
+aloof(adj.) : reserved, distant
+_
+altercation(n.) : an argument, dispute
+_
+amalgamation(n.) : a union, a merger
+_
+ambivalent(adj.) : having contradictory feelings
+_
+amble(v.) : to stroll, walk
+_
+ameliorate(v.) : to improve, to make better
+_
+amend(v.) : to change for the better, improve
+_
+amiable(adj.) : friendly, affable
+_
+amorous(adj.) : relating to or showing love
+_
+amorphous(adj.) : without shape or borders
+_
+anomaly(n.) : something that does not fit into the normal order
+_
+antechamber(n.) : a waiting room
+_
+anxiety(n.) : uneasiness
+_
+aphorism(n.) : a short saying
+_
+apocalypse(n.) : total devastation, the end of the world
+_
+apparitional(adj.) : ghostly, spectral
+_
+arbitrator(n.) : one who settles controversy between two sides
+_
+ascetic(n.) : one who practices restraint as a means of self-discipline, usually religious
+_
+assuage(v.) : to ease, pacify
+_
+atone(v.) : to apologize, make amends
+_
+audacious(adj.) : excessively bold
+_
+augment(v.) : to increase or make larger
+_
+austere(adj.) : very bare, bleak, simple
+_
+baleful(adj.) : harmful, threatening
+_
+bard(n.) : a poet, often a singer as well
+_
+battery(n.) : an assault or an array of similar things intended for use together
+_
+belligerent(adj.) : contentious, ready to fight
+_
+benevolent(adj.) : kind, good, caring
+_
+benign(adj.) : non-threatening, innocuous
+_
+berate(v.) : to scold severely
+_
+bereft(adj.) : without, devoid of
+_
+bide(v.) : to wait, or remain in a condition
+_
+bilk(v.) : to cheat, to swindle
+_
+blandish(v.) : to coax through flattery
+_
+bloated(adj.) : swollen, bigger than desired
+_
+boisterous(adj.) : loud, energetic
+_
+bourgeois(adj.) : middle class
+_
+brash(adj.) : hasty or lacking in sensitivity
+_
+brazen(adj.) : excessively bold, brash
+_
+brumal(adj.) : wintry, relating to winter
+_
+brusque(adj.) : short, abrupt, dismissive
+_
+buffet(n.) : a spread of food involving choices
+_
+buffet(v.) : to hit or strike
+_
+burgeon(v.) : to come forth, blossom
+_
+cacophony(n.) : noise, discordant sound
+_
+cadence(n.) : rhythm
+_
+cajole(v.) : to urge, coax
+_
+callous(adj.) : harsh, cold, unfeeling
+_
+calumny(n.) : an attempt to defame another's reputation
+_
+camaraderie(n.) : cheerful unity among a group
+_
+canvas(n.) : a piece of cloth on which an artist paints
+_
+capricious(adj.) : impulsive, unpredictable, subject to whim
+_
+captivate(v.) : to hold the interest of, to gain the attention of
+_
+carouse(v.) : to revel, to party
+_
+cavity(n.) : a hole
+_
+cavort(v.) : to frolic, leap, prance
+_
+celestial(adj.) : relating to the sky or the heavens
+_
+chastise(v.) : to criticize, to scold
+_
+choreographed(adj.) : arranged, as in dance
+_
+circumlocution(n.) : indirect language
+_
+circumspect(adj.) : cautious
+_
+clairvoyant(adj.) : able to see things that others cannot
+_
+claustrophobia(n.) : an abnormal fear of closed or crowded spaces
+_
+cliché(n.) : a trite, overused expression
+_
+coalesce(v.) : to combine into one
+_
+cogent(adj.) : intelligent, viable
+_
+collusion(n.) : a conspiracy, a secret agreement
+_
+colossus(n.) : an enormous structure
+_
+comatose(adj.) : lethargic
+_
+commendable(adj.) : worthy of praise
+_
+commodious(adj.) : spacious, roomy
+_
+compel(v.) : to force
+_
+complicit(adj.) : being an accomplice in a wrongful act
+_
+compliment(n.) : an expression of esteem or approval
+_
+concede(v.) : to give in, to accept
+_
+conciliatory(adj.) : agreeable, friendly
+_
+concoct(v.) : to make up or invent
+_
+concord(n.) : agreement
+_
+conduit(n.) : a pipe, passage, channel
+_
+confluence(n.) : a convergence, a coming together
+_
+confound(v.) : to frustrate
+_
+connotation(n.) : a meaning or association suggested by a word beyond its definition
+_
+contusion(n.) : bruise, injury
+_
+convalescence(n.) : the gradual return to health after illness
+_
+copious(adj.) : abundant, plentiful
+_
+corpulent(adj.) : very fat
+_
+cosmopolitan(adj.) : worldly, sophisticated
+_
+credulity(n.) : readiness to believe
+_
+cursory(adj.) : brief to the point of being superficial
+_
+daft(adj.) : insane, foolish
+_
+daunting(adj.) : intimidating
+_
+dearth(n.) : a lack, scarcity
+_
+defame(v.) : to destroy the reputation of
+_
+deft(adj.) : skilled, adept
+_
+defunct(adj.) : no longer used or existing
+_
+deleterious(adj.) : harmful
+_
+delude(v.) : to deceive, to mislead
+_
+deluge(n.) : a great flood or something that overwhelms like a flood
+_
+derelict(adj.) : run-down, abandoned
+_
+desolate(adj.) : deserted, lifeless
+_
+despondent(adj.) : discouraged, hopeless, depressed
+_
+destitute(adj.) : impoverished
+_
+diaphanous(adj.) : transparent, light, airy
+_
+dictate(v.) : to pronounce, command, prescribe
+_
+differentiate(v.) : to distinguish, to make different
+_
+dilapidated(adj.) : in a state of disrepair
+_
+diligent(adj.) : careful, showing care
+_
+diminish(v.) : to decrease or make smaller
+_
+diminutive(adj.) : miniature, small
+_
+discreet(adj.) : prudent or inconspicuous
+_
+discrete(adj.) : separate, distinct, individual
+_
+disparage(v.) : to criticize, degrade, belittle
+_
+dissonance(n.) : lack of harmony or agreement
+_
+divergent(adj.) : different, deviating, contrary
+_
+diverse(adj.) : varied
+_
+divisive(adj.) : causing conflict, opposition
+_
+domicile(n.) : a residence, a home
+_
+doppelganger(n.) : a ghostly double of a living person
+_
+douse(v.) : to drench, saturate
+_
+dutiful(adj.) : careful to fulfill obligations
+_
+dynamic(adj.) : characterized by continuous change or activity
+_
+elocution(n.) : the art of public speaking
+_
+elucidate(v.) : to clarify
+_
+empathetic(adj.) : feeling another's pain as one's own
+_
+empathy(n.) : the experience of another's feelings as one's own
+_
+enervate(v.) : to weaken, make weary
+_
+enervated(adj.) : lacking energy, weakened, exhausted
+_
+entity(n.) : something that exists as a discrete unit
+_
+entomology(n.) : the study of insects
+_
+envious(adj.) : jealous
+_
+erect(v.) : to construct, to raise
+_
+erroneous(adj.) : mistaken, incorrect
+_
+espouse(v.) : to support, or to marry
+_
+espy(v.)- : catch sight of, glimpse
+_
+ethereal(adj.) : heavenly, exceptionally delicate or refined
+_
+euphoric(adj.) : elated, overjoyed
+_
+exacerbate(v.) : to make more violent, intense
+_
+excursion(n.) : a trip, an outing
+_
+exemplary(adj.) : serving as an example
+_
+exigent(adj.) : critical, urgent
+_
+existential(adj.) : relating to existence
+_
+exorbitant(adj.) : excessive
+_
+extol(v.) : to praise
+_
+extravagant(adj.) : excessive, over-the-top
+_
+fabricate(v.) : to invent, make-up, concoct
+_
+fabulist(n.) : a teller of fables; a liar
+_
+facile(adj.) : easy
+_
+fallacious(adj.) : incorrect, misleading
+_
+familial(adj.) : relating to family
+_
+fatuous(adj.) : silly, foolish
+_
+fecund(adj.) : fertile, fruitful
+_
+feign(v.) : to fake or pretend to
+_
+feral(adj.) : savage, wild, untamed
+_
+fetter(v.) : to restrain, chain, tie
+_
+fey(adj.) : magical
+_
+fickle(adj.) : characterized by changeableness, whimsical
+_
+figurative(adj.) : symbolic
+_
+firmament(n.) : the sky, the heavens
+_
+flabbergasted(adj.) : astounded, stupefied
+_
+flaccid(adj.) : limp
+_
+flattery(n.) : compliments, sycophancy
+_
+flout(v.) : to scorn, ignore, show contempt for
+_
+fluctuate(v.) : to vary irregularly
+_
+flux(n.) : a state of constant change or a flow
+_
+forage(v.) : to rummage, scavenge, graze for food
+_
+forestall(v.) : to delay, impede
+_
+forlorn(adj.) : lonely, hopeless
+_
+formidable(adj.) : arousing fear or alarm
+_
+forsake(v.) : to abandon, forget
+_
+fortify(v.) : to strengthen
+_
+fortitude(n.) : strength, bravery
+_
+fortuitous(adj.) : lucky, occurring by chance
+_
+foster(v.) : to stimulate, promote, encourage
+_
+frenetic(adj.) : frenzied, hectic, frantic
+_
+gape(v.) : to open the mouth and stare stupidly
+_
+gay(adj.) : happy, cheery, or homosexual
+_
+gluttonous(adj.) : insatiable in appetite
+_
+goad(v.) : to urge, to provoke into action
+_
+gourmand(n.) : one who likes eating and drinking
+_
+grandiose(adj.) : extraordinary, grand in scope
+_
+gregarious(adj.) : sociable, outgoing
+_
+grotto(n.) : a small cave or cavern
+_
+guile(n.) : deceitful actions or behavior
+_
+hail(v.) : to come from
+_
+hapless(adj.) : unlucky
+_
+harmony(n.) : agreement, often of sound
+_
+harrowing(adj.) : agonizing, distressing
+_
+hedonist(n.) : one whose primary pursuit is pleasure
+_
+henchman(n.) : a trusted follower, goon
+_
+hiatus(n.) : an interruption in continuity, a break
+_
+hiemal(adj.) : wintry, relating to winter
+_
+hierarchy(n.) : a ranking system of groups or individuals
+_
+histrionic(adj.) : excessively dramatic or emotional
+_
+idolatrous(adj.) : worshiping excessively an object or person
+_
+illusory(adj.) : deceptive, produced by an illusion
+_
+immaculate(adj.) : impeccably clean, spotless, pure
+_
+immutable(adj.) : not susceptible to change
+_
+impecunious(adj.) : excessively poor
+_
+impervious(adj.) : unable to be penetrated, unaffected
+_
+impudent(adj.) : rude, improper
+_
+incessant(adj.) : without interruption
+_
+incisive(adj.) : clear, sharp, direct
+_
+inclement(adj.) : stormy, bad, severe
+_
+inclination(n.) : a tendency, propensity
+_
+indictment(n.) : accusation of wrongdoing
+_
+indignation(n.) : anger due to an unfair situation
+_
+inextricable(adj.) : hopelessly confused or tangled
+_
+infuse(v.) : to inject
+_
+ingenious(adj.) : marked by special intelligence
+_
+inimical(adj.) : hostile, threatening
+_
+iniquity(n.) : a wicked act, a sin
+_
+innate(adj.) : inborn, native, inherent
+_
+innocuous(adj.) : harmless
+_
+inquisitor(n.) : someone who asks questions or makes an inquiry
+_
+inundate(v.) : to flood
+_
+invariable(adj.) : not susceptible to change
+_
+invective(n.) : a verbal attack
+_
+inveterate(adj.) : habitual, natural
+_
+irascible(adj.) : easily angered
+_
+jubilant(adj.) : joyful, happy
+_
+judicious(adj.) : of sound judgment
+_
+juvenile(adj.) : young or immature
+_
+juxtapose(v.) : to put next to each other
+_
+labyrinthine(adj.) : intricate, maze-like
+_
+laceration(n.) : a cut, a rip
+_
+lachrymose(adj.) : tearful
+_
+latent(adj.) : present but hidden
+_
+laud(v.) : to applaud or praise
+_
+laudatory(adj.) : admiring, praising
+_
+lavish(adj.) : extravagant
+_
+lethargic(adj.) : sluggish, weary, apathetic
+_
+lewd(adj.) : vulgar, offensive, rude
+_
+libel(n.) : a statement that gives an unjust or unfavorable representation of a person or thing
+_
+licentious(adj.) : amoral, lawless, lewd
+_
+limber(adj.) : bending or flexing readily, pliable
+_
+limpid(adj.) : clear, easily understood
+_
+linchpin(n.) : something that holds separate things together
+_
+lithe(adj.) : graceful, flexible, supple
+_
+oquacious(adj.) : talkative
+_
+lull(n.) : a relatively calm interval, as in a storm
+_
+luminescence(n.) : light from non-thermal sources
+_
+magnanimous(adj.) : generous, noble
+_
+malaise(n.) : vague feeling of discomfort malevolent(adj.) - having intent to harm others
+_
+malicious(adj.) : malevolent, harmful
+_
+malign(v.) : to slander, to smear, to libel, to defame, to speak evil of
+_
+malleable(adj.) : easily shaped or formed
+_
+mandatory(adj.) : required, not optional
+_
+manifest(v.) : to show clearly
+_
+manifold(adj.) : many
+_
+masticate(v.) : to chew
+_
+matrimony(n.) : marriage
+_
+maudlin(adj.) : sentimental
+_
+maxim(n.) : a common saying of advice or virtue
+_
+meager(adj.) : lacking in quality stature
+_
+mediate(v.) : to intervene, to arbitrate, to sort out
+_
+melodramatic(adj.) : exaggeratedly emotional or sentimental; histrionic
+_
+mendacious(adj.) : inclined to lie or mislead
+_
+mercurial(adj.) : quick and changeable in temperament
+_
+meritorious(adj.) : deserving of praise or merit
+_
+metamorphosis(n.) : a change of form, shape, substance
+_
+mimic(v.) : to imitate, to copy
+_
+misogyny(n.) : hatred of women
+_
+modicum(n.) : a small amount of something
+_
+mollify(v.) : to soften in temper
+_
+monogamy(n.) : having only one spouse at a time
+_
+mores(n.) : moral attitudes
+_
+morose(adj.) : gloomy or sullen
+_
+munificent(adj.) : generous, benevolent
+_
+mutability(n.) : capability of change
+_
+myopic(adj.) : short-sighted
+_
+myriad(adj.) : consisting of a very great number
+_
+narrate(v.) : to tell a story
+_
+nebulous(adj.) : indistinct, hazy
+_
+nefarious(adj.) : horribly villainous
+_
+neologism(n.) : the creation of new words, or a new word
+_
+neonate(n.) : a newborn baby
+_
+noisome(adj.) : foul, offensive, particularly to the sense of smell
+_
+notoriety(n.) : infamy, known in bad regard
+_
+novel(adj.) : strikingly new, unusual, or different
+_
+noxious(adj.) : harmful, toxic
+_
+obdurate(adj.) : unyielding to persuasion or moral influences
+_
+obfuscate(v.) : to render incomprehensible
+_
+obsequious(adj.) : excessively compliant or submissive
+_
+odious(adj.) : meriting strong displeasure
+_
+officious(adj.) : offering unwanted help or service
+_
+olfactory(adj.) : relating to the sense of smell
+_
+ominous(adj.) : foreboding or foreshadowing evil, portentous
+_
+oration(n.) : a dignified and formal speech
+_
+ostracize(v.) : to exclude from a community
+_
+pacify(v.) : to sooth, ease
+_
+paragon(n.) : model of perfection
+_
+pariah(n.) : an outcast
+_
+parody(n.) : a satirical imitation
+_
+patent(adj.) : clear, apparent
+_
+pedagogue(n.) : a schoolteacher
+_
+pellucid(adj.) : clear
+_
+penchant(n.) : a tendency, partiality, preference
+_
+peregrinate(v.) : to travel from place to place on foot
+_
+perfunctory(adj.) : showing little enthusiasm, done as duty
+_
+permeate(v.) : to spread out, to pervade
+_
+persevere(v.) : to persist, remain constant
+_
+pertinacious(adj.) : stubbornly persistent, holding to a belief or position
+_
+peruse(v.) : to examine carefully
+_
+pervasive(adj.) : to spread throughout
+_
+petulance(n.) : irritability, impoliteness
+_
+physiognomy(n.) : the art of judging human character from facial features
+_
+pique(v.) : to provoke or to cause indignation
+_
+pithy(adj.) : succinctly meaningful
+_
+pittance(n.)- : very small amount
+_
+placate(v.) : to soothe, appease
+_
+placid(adj.) : calm, tranquil
+_
+plethora(n.) : a great number, an abundance
+_
+pliable(adj.) : flexible, bendable
+_
+poach(v.) : to hunt or fish illegally
+_
+poised(adj.) : balanced, readied
+_
+polygamy(n.) : having more than one spouse at a time
+_
+portentous(adj.) : foreboding or foreshadowing evil, ominous
+_
+portly(adj.) : fat, chubby, round
+_
+precarious(adj.) : dangerously lacking in security or stability
+_
+predestination(n.) : the concept of destiny or fate
+_
+premonition(n.) : a presentiment of the future
+_
+preponderance(n.) : a great amount or frequency
+_
+presage(n.) : an omen
+_
+prestidigitation(n.) : a sleight of hand
+_
+presumptuous(adj.) : disrespectfully bold
+_
+profane(adj.) : indecent, blasphemous
+_
+profuse(adj.) : abundant, lavish, prolific
+_
+propensity(n.) : an inclination, preference
+_
+propriety(n.) : decency, state of being proper
+_
+protean(adj.) : readily taking on various shapes or forms
+_
+prudent(adj.) : cautious, careful
+_
+puerile(adj.) : immature
+_
+pugnacious(adj.) : belligerent
+_
+pulchritude(n.) : physical beauty
+_
+punctilious(adj.) : eager to follow rules
+_
+pungent(adj.) : having a sharp, strong quality especially related to smell
+_
+purport(v.) : to present an intention that is often FALSE
+_
+putrid(adj.) : rotten, rancid, foul
+_
+quaint(adj.) : old-fashioned
+_
+quidpro : (n., latin) - a mutually beneficial exchange
+_
+quotidian(adj.) : daily, everyday
+_
+radiant(adj.) : bright, beaming
+_
+rancid(adj.) : rotten, spoiled, disgusting in smell or taste
+_
+ratiocinate(v.) : to think, contemplate
+_
+raze(v.) : to demolish
+_
+recalcitrant(adj.) : defiant
+_
+recalibrate(v.) : to readjust or make corrections to
+_
+recapitulate(v.) : to repeat, reiterate
+_
+rectify(v.) : to set right, correct
+_
+redact(v.) : to revise, edit re
+_
+doubtable(adj.) : formidable, commanding respect
+_
+redress(v.) : to set right or remedy
+_
+reel(v.) : to be thrown off balance or feel dizzy
+_
+refrain(v.) : to hold oneself back, forbear
+_
+reiterate(v.) : to repeat
+_
+relish(v.) : to take zestful pleasure in, enjoy the flavor of
+_
+remiss(adj.) : negligent, exhibiting carelessness
+_
+render(v.) : to say, or to make
+_
+renovate(v.) : to restore, return to original state
+_
+repose(n.) : rest, sleep
+_
+reprehensible(adj.) : deserving criticism
+_
+repudiate(v.) : to reject, turn down
+_
+repulse(v.) : to cause disgust or distaste, or to drive back, repel
+_
+requisition(n.) : a demand for goods, often by an authority
+_
+restitution(n.) : compensation, reimbursement
+_
+retaliation(n.) : revenge, punishment
+_
+retract(v.) : withdraw
+_
+retribution(n.) : vengeance, revenge, payback
+_
+revel(v.) : to enjoy
+_
+rife(adj.) : abundant
+_
+ruddy(adj.) : having a healthy, reddish color
+_
+ruse(n.) : a trick rustic(adj.) - relating to country life
+_
+saccharine(adj.) : overly sweet
+_
+sacrosanct(adj.) : sacred, holy
+_
+sagacious(adj.) : shrewd, showing sound judgment
+_
+salient(adj.) : significant, conspicuous
+_
+salutation(n.) : a greeting
+_
+sanguine(adj.) : cheery, optimistic, hopeful
+_
+sate(v.) : to satisfy (an appetite) fully.
+_
+satiate(v.) : to satisfy excessively
+_
+savor(v.) : to appreciate fully, enjoy
+_
+scathing(adj.) : hurtful, critical
+_
+scourge(n.) : a plague
+_
+scurrilous(adj.) : crude, vulgar
+_
+sedate(v.) : to calm, soothe
+_
+sedentary(adj.) : sitting
+_
+seer(n.) : a fortune teller
+_
+seminal(adj.) : original, ground-breaking
+_
+serendipity(n.) : the act of finding things not sought, luck
+_
+slander(n.) : a FALSE statement to damage the reputation of another
+_
+sobriety(n.) : moderation from excess, calm, tranquility
+_
+somnolent(adj.) : sleepy
+_
+soothsayer(n.) : a fortune teller
+_
+sordid(adj.) : dirty
+_
+spectral(adj.) : ghostly
+_
+spurious(adj.) : FALSE but intended to seem believable or possible
+_
+stagnant(adj.) : still, not flowing
+_
+stagnate(v.) : to be idle, to be still
+_
+static(adj.) : not moving, being at rest
+_
+steadfast(adj.) : fixed or unchanging
+_
+strenuous(adj.) : requiring tremendous strength or energy
+_
+strife(n.) : conflict
+_
+stupefy(v.) : to astound
+_
+submissive(adj.) : easily yielding to authority
+_
+subsist(v.) : to live, exist
+_
+succinct(adj.) : marked by compact precision
+_
+suffice(v.) : to meet needs
+_
+supplant(v.) : to displace and substitute for another
+_
+surfeit(n.) : an excess, a surplus, an overabundance
+_
+surmise(v.) : to guess, infer, suppose
+_
+surreptitious(adj.) : done in a secret, or stealthy way
+_
+swarthy(adj.) : of dark color or complexion
+_
+sybarite(n.) : someone devoted to pleasure and luxury, a voluptuary
+_
+sycophant(n.) : a self-serving flatterer
+_
+sympathetic(adj.) : compassionate
+_
+sympathy(n.) : an expression of pity for another, compassion
+_
+synopsis(n.) : a summary
+_
+taciturn(adj.) : not inclined to talk
+_
+tantamount(adj.) : equivalent in value or significance
+_
+tedious(adj.) : boring, dull
+_
+telepathic(adj.) : capable of reading minds
+_
+tenuous(adj.) : having little substance or strength
+_
+terrestrial(adj.) : relating to the land
+_
+terse(adj.) : abrupt, short, brief
+_
+timorous(adj.) : fearful, timid
+_
+tome(n.) : a large book
+_
+toothsome(adj.) : delicious, luscious
+_
+torpid(adj.) : lazy, lethargic, moving slowly
+_
+torrid(adj.) : giving off intense heat, passionate
+_
+tortuous(adj.) : winding, twisted
+_
+tragedy(n.) : a disastrous event, or a work of art in which the hero meets a terrible fate
+_
+tranquil(adj.) : calm, serene, peaceful
+_
+travesty(n.) : a grossly inferior imitation
+_
+trek(v.) : to walk, travel by foot
+_
+trite(adj.) : overused, hackneyed
+_
+truculent(adj.) : eager to fight, violent
+_
+ubiquitous(adj.) : existing everywhere, widespread
+_
+ultimate(n.) : the last part, or a fundamental element
+_
+umbrage(n.) : anger, offense, resentment
+_
+uncanny(adj.) : of supernatural character or origin
+_
+undulate(v.) : to move in a smooth wavelike motion
+_
+uniform(adj.) : unvarying, conforming to one principle
+_
+unilateral(adj.) : having only one side
+_
+unique(adj.) : being the only one of its kind
+_
+upbraid(v.) : to criticize, scold, reproach
+_
+vacillate(v.) : to sway from one side to another
+_
+variance(n.) : a difference between what is expected and what actually occurs
+_
+variegate(v.) : to diversify
+_
+vast(adj.) : enormous, immense
+_
+veneer(n.) : a superficial or deceptively attractive appearance, façade
+_
+veracious(adj.) : honest, truthful
+_
+verbose(adj.) : wordy
+_
+vicarious(adj.) : experienced through another's actions
+_
+vicissitudes(n.) : the unexpected changes and shifts often encountered in one's life
+_
+vigor(n.) : vitality and energy, vim.
+_
+vim(n.) : energy, vigor.
+_
+vivacious(adj.) : lively, spirited, full of life
+_
+vocation(n.) : one's work or professional calling
+_
+volition(n.) : a conscious choice or decision
+_
+voluminous(adj.) : large, ample
+_
+voluptuary(n.) : someone devoted to sensory pleasure and luxury, a sybarite
+_
+wane(v.) : to decrease gradually in size or degree
+_
+wax(v.) : to increase gradually in size or degree
+_
+weather(v.) : to withstand or survive a situation
+_
+whet(v.) : to make more keen, stimulate
+_
+winsome(adj.) : charming, attractive
+_
